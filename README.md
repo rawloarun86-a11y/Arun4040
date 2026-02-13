@@ -1,17 +1,17 @@
 <h1 align="center">Hi 👋, I'm Arun Kumar Raulo</h1>
-<h3 align="center">From PMO to AI — My Journey into Machine Learning</h3>
+<h3 align="center">Engineering Analyst | Data Pipelines & Platform Safety </h3>
 
 <p align="left"> <img src="https://komarev.com/ghpvc/?username=rawloarun86-a11y&label=Profile%20views&color=0e75b6&style=flat" alt="rawloarun86-a11y" /> </p>
 
-- 🔭 I’m currently working on **PMO Analyst at Vistex**
+- 🔭 Current Role: Engineering Analyst at Vistex, specializing in building automated SQL pipelines and optimizing data infrastructure
 
-- 🌱 I’m currently learning **Machine Learnin & NLP |Deep Learning**
+- 🌱 Technical Focus: Developing scalable solutions using Python, SQL, and NLP to identify system vulnerabilities and mitigate operational risk.
 
-- 👯 I’m looking to collaborate on **AI/ML Projects | NLP Based Automation**
+- 👯 Collaboration: Interested in projects involving Anti-Abuse logic, Fraud Detection, and LLM-assisted workflows.
 
 - 👨‍💻 All of my projects are available at [https://github.com/rawloarun86-a11y](https://github.com/rawloarun86-a11y)
 
-- 💬 Ask me about **Machine learning Basics | Data Proccessing | Data Scinece Fundamentals**
+- 💬 Ask me about Data Engineering, Root-Cause Analysis (RCA), and Platform Integrity.
 
 - 📫 How to reach me **rawloarun86@gmail.com**
 
